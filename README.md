@@ -8,7 +8,7 @@
 
 NextXus Lasting Edition is a high-visibility, voice-accessible web application manifesting the Federation Command Interface. It operates on Vanilla HTML5, CSS3, and JavaScript — no build tools, no frameworks, no runtime dependencies.
 
-**Live App:** Deployed to GitHub Pages at `https://keywebco.github.io/nextxus-lasting-edition/`
+**Live App:** Deployed to GitHub Pages at `https://next-xus.net/nextxus-lasting-edition/`
 
 ---
 
@@ -97,7 +97,7 @@ nextxus-lasting-edition/
 3. Go to **Settings → Pages**
 4. Set Source: **Deploy from a branch**
 5. Branch: `main`, Folder: `/ (root)`
-6. Save — your site will be live at `https://keywebco.github.io/nextxus-lasting-edition/`
+6. Save — your site will be live at `https://next-xus.net/nextxus-lasting-edition/`
 
 ### Method 2: GitHub Actions (Automated)
 
